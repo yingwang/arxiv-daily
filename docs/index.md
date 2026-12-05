@@ -1,4 +1,4 @@
-# arXiv 每日摘要 · 2026-12-04
+# arXiv 每日摘要 · 2026-12-05
 
 > 自动抓取，方向：图像复原 / 低层视觉、大语言模型、具身智能。数据来自 arXiv API，仅收录最近两天提交的论文，标题与摘要保留英文原文。
 
@@ -31,27 +31,6 @@ Reliable crop water stress assessment requires physiologically meaningful therma
 - 提交：2026-12-03 · 分类 cs.CV · arXiv:2612.04965v1
 
 Mamba has demonstrated significant potential in image super-resolution due to its linear computational complexity and excellent long-range modeling capabilities. Existing studies typically employ multi-directional scanning to overcome Mamba's inherent causal constraints, enhancing spatial relationship modeling.
-
-### [Infinite Fourier Features: A Harmonic Generalization of Fourier Feature Networks](http://arxiv.org/abs/2612.04189v1)
-
-- 作者：Juan Molina, Francisco Sahli Costabal
-- 提交：2026-12-02 · 分类 cs.LG · arXiv:2612.04189v1
-
-Fourier Feature (FF) networks alleviate the frequency bias of coordinate-based neural representations by applying a single set of sine and cosine functions to a frozen random projection.
-
-### [TrustGS: Trustworthy 3D Gaussian Splatting via Uncertainty-Modulated Rendering](http://arxiv.org/abs/2612.03164v1)
-
-- 作者：Teng Wang, Teng Yan, Zhiyuan Huang, Zhaoyu Yang, Zhenchao Qi 等 6 人
-- 提交：2026-12-02 · 分类 cs.CV · arXiv:2612.03164v1
-
-3D Gaussian Splatting (3DGS) renders each pixel via alpha-compositing, whose weights form a proper probability distribution over the Gaussians along a ray. We show the resulting mixture variance $\hat{U}=\mathbb{E}[c^2]-\mathbb{E}[c]^2$ is exactly the disagreement of a weighted ensemble of per-ray scene hypotheses -- t…
-
-### [Trajectory Drift Guides Dynamic Inference for Image Restoration](http://arxiv.org/abs/2612.02943v1)
-
-- 作者：Qi Yu, Hanlin Wu, Xiaohui Sun
-- 提交：2026-12-02 · 分类 cs.CV · arXiv:2612.02943v1
-
-Image restoration is spatially heterogeneous: regions within the same degraded image can differ substantially in content complexity, degradation severity, and recoverable information.
 
 ## 大语言模型
 
@@ -227,4 +206,4 @@ Completing a manipulation sequence does not guarantee wet-lab task success: an a
 
 ---
 
-本期共收录 31 篇。
+本期共收录 28 篇。
