@@ -1,8 +1,64 @@
-# arXiv 每日摘要 · 2026-12-09
+# arXiv 每日摘要 · 2026-12-10
 
 > 自动抓取，方向：图像复原 / 低层视觉、大语言模型、具身智能。数据来自 arXiv API，仅收录最近两天提交的论文，标题与摘要保留英文原文。
 
 ## 图像复原 / 低层视觉
+
+### [Learning Solver-State Score Corrections for Hyperspectral Image Restoration](http://arxiv.org/abs/2612.14936v1)
+
+- 作者：Yukun Cui, Jiangshe Zhang, Shuang Xu, Lilun Deng, Haowen Bai 等 9 人
+- 提交：2026-12-09 · 分类 cs.CV · arXiv:2612.14936v1
+
+Hyperspectral image restoration aims to suppress noise or enhance spatial resolution while preserving spectral information. Model-based methods formulate restoration as an optimization problem that combines data fidelity with priors such as low rank and local smoothness.
+
+### [PCD: Reference-Free Detection of Impactful Hallucinations in Super-Resolved MRI](http://arxiv.org/abs/2612.14903v1)
+
+- 作者：Jaivardhan Biyani, Vadivu G
+- 提交：2026-12-09 · 分类 cs.CV · arXiv:2612.14903v1
+
+Super-resolution (SR) turns a fast, low-resolution MRI scan into a sharper image that can be used for diagnosis. However, an SR model has to predict fine detail that the scanner did not measure.
+
+### [Rethinking Mapping Conflicts in Joint Low-Light Image Enhancement and Deblurring](http://arxiv.org/abs/2612.14707v1)
+
+- 作者：Ruxue Li, Hansen Feng, Lizhi Wang
+- 提交：2026-12-09 · 分类 cs.CV · arXiv:2612.14707v1
+
+Joint low-light image enhancement and deblurring remains challenging in dynamic scenes due to an inherent exposure trade-off: longer exposures improve the signal-to-noise ratio but introduce motion blur, whereas shorter exposures reduce blur but leave significant noise.
+
+### [RADNet: Retinex-based adaptive spatial diffusion network for thermal-guided low-light UAV image enhancement](http://arxiv.org/abs/2612.14633v1)
+
+- 作者：Yu Wang, Zhicheng Zhao, Jiangong Xu, Dong Geng, Changyu Shi 等 8 人
+- 提交：2026-12-09 · 分类 cs.CV · arXiv:2612.14633v1
+
+Low-Light UAV imagery often suffers from severe underexposure and spatially nonuniform illumination, which obscure visible structures and degrade downstream perception. Thermal imagery can provide complementary structural cues under such conditions.
+
+### [Learnability Enhancement for Low-Light Raw Image Denoising: A Data Perspective](http://arxiv.org/abs/2612.14619v1)
+
+- 作者：Hansen Feng, Lizhi Wang, Yuzhi Wang, Haoqiang Fan, Hua Huang
+- 提交：2026-12-09 · 分类 eess.IV · arXiv:2612.14619v1
+
+Low-light raw image denoising is an essential task in computational photography, to which the learning-based method has become the mainstream solution. The standard paradigm of the learning-based method is to learn the mapping between the paired real data, i.e., the low-light noisy image and its clean counterpart.
+
+### [StreamST: Real-Time Streaming Space-Time Video Super-Resolution with Diffusion Models](http://arxiv.org/abs/2612.14373v1)
+
+- 作者：Peilin Sun, Guo-Hua Wang, Xiaohao Chen, Qing-Guo Chen, Zhao Xu 等 6 人
+- 提交：2026-12-09 · 分类 cs.CV · arXiv:2612.14373v1
+
+Space-time video super-resolution (STVSR) aims to increase both the spatial resolution and frame rate of videos. Existing diffusion-based methods achieve strong restoration quality, but their high inference cost limits real-time processing of continuous video streams.
+
+### [DiGAConv: Diffusion-driven Guidance-modulated Adaptive Convolution for Pansharpening](http://arxiv.org/abs/2612.14232v1)
+
+- 作者：Chenghao Yue, Ran Ran, Yu Zhong, Zihan Cao, Hong-Xia Dou 等 6 人
+- 提交：2026-12-09 · 分类 cs.CV · arXiv:2612.14232v1
+
+Standard convolutional kernels in pansharpening often face challenges due to spatial invariance, resulting in limited adaptability and efficiency in feature extraction.
+
+### [FourRestore: Exploring Lightweight Architectures for Composite Image Restoration](http://arxiv.org/abs/2612.13873v1)
+
+- 作者：Aneesh Vyas, Judith Nkechinyere Njoku, Gregory Saul, Diksha Shukla
+- 提交：2026-12-08 · 分类 cs.CV · arXiv:2612.13873v1
+
+Composite image restoration must balance restoration quality and model complexity when recovering images affected by multiple degradations. We investigate lightweight architectural choices for scene-conditioned restoration through FourRestore, a resolution-aware encoder-decoder combining local channel processing, windo…
 
 ### [Does Curvature Make a Hyperbolic GAN Generator Robust to Noise?](http://arxiv.org/abs/2612.13061v1)
 
@@ -32,233 +88,177 @@ Underwater image restoration lacks ground truth: the water-free scene cannot be 
 
 Few-step diffusion models enable perceptually realistic image super-resolution, yet generative refinement can alter structures already supported by low-quality observations.
 
-### [R$^2$UHD: Closing the Context-Detail Reciprocal Refinement Loop for Lightweight UHD Image Restoration](http://arxiv.org/abs/2612.12809v1)
-
-- 作者：Jiaxu Su, Zhijian Wu, Chang Xu, Jun Li, Yefeng Zheng
-- 提交：2026-12-08 · 分类 cs.CV · arXiv:2612.12809v1
-
-Ultra-high-definition (UHD) image restoration must recover global structure and fine detail under tight compute and memory budgets, where quadratic self-attention over 4K resolutions is prohibitive.
-
-### [HalluciText: Mitigating Text Hallucinations in Diffusion-Based Image Restoration](http://arxiv.org/abs/2612.12446v1)
-
-- 作者：Zhiming Hu, Angela Ye, Ran Zhang, Tristan Ty Aumentado-Armstrong, Samrudhdhi B. Rangrej 等 10 人
-- 提交：2026-12-08 · 分类 cs.CV · arXiv:2612.12446v1
-
-Diffusion-based image restoration models produce visually compelling results but systematically hallucinate text, generating characters that appear sharp and legible yet are factually incorrect.
-
-### [CLEMENS: Controllable Learning for Multi-Degradation Image Restoration and Enhancement with Selectivity](http://arxiv.org/abs/2612.12441v1)
-
-- 作者：Qiyu Yang, Fayang Liu, Tingyu Yang, Yuchen Zhang, Yuan Cheng 等 6 人
-- 提交：2026-12-08 · 分类 cs.CV · arXiv:2612.12441v1
-
-Real-world images often contain interacting degradations that obscure visual information while shaping scene appearance. In photographic restoration, improving visibility while preserving the desired atmosphere requires different degrees of correction rather than uniform removal.
-
-### [ReViseSR: Revising Generative Real-World Super-Resolution Where It Fails](http://arxiv.org/abs/2612.12336v1)
-
-- 作者：Congyu Wang, Long Sun, Jiangxin Dong, Jinshan Pan
-- 提交：2026-12-08 · 分类 cs.CV · arXiv:2612.12336v1
-
-Generative real-world image super-resolution can produce perceptually convincing restorations but may introduce localized hallucinations. Repeated generation may leave the original errors unresolved while altering regions that have already been faithfully restored.
-
-### [AGPOSR: Adaptive Generative Prior Orchestration for Image Super-Resolution](http://arxiv.org/abs/2612.12319v1)
-
-- 作者：Junyang Chen, Jiangxin Dong, Hao Chen, Xindong Zhang, Jinshan Pan
-- 提交：2026-12-08 · 分类 cs.CV · arXiv:2612.12319v1
-
-We propose AGPOSR, an image super-resolution framework that adaptively orchestrates generative priors to meet the restoration needs of each region. Two observations motivate our design.
-
-### [PhysConSR: Learning Fast Differentiable Physically-Informed Continuous Medical Super-Resolution via 2D Gaussians](http://arxiv.org/abs/2612.11417v1)
-
-- 作者：Zhifeng Wang, Long Peng, Xingyue Zhao, Chenyang Zhu, Kai Xu 等 6 人
-- 提交：2026-12-07 · 分类 cs.CV · arXiv:2612.11417v1
-
-Magnetic resonance imaging (MRI) is crucial for clinical diagnosis. However, scan time and hardware constraints often result in low-resolution or anisotropic acquisitions, limiting the detection of fine anatomical structures and subtle lesions.
-
-### [PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations](http://arxiv.org/abs/2612.11085v1)
-
-- 作者：Guohao Peng, Yichen Zhou, Heshan Li, Zhipeng Gu, Yanpu Yun 等 8 人
-- 提交：2026-12-07 · 分类 cs.RO · arXiv:2612.11085v1
-
-Large-rotation outdoor point cloud registration is a critical yet challenging problem for autonomous driving, long-term localization, loop closure, and large-scale mapping, where LiDAR scans may be captured from substantially different viewpoints without a reliable initial pose.
-
-### [Looped Conditioning for Generative Image Restoration](http://arxiv.org/abs/2612.10918v1)
-
-- 作者：Tongtong Cheng, Xiaoxu Chen, Kai Li, Chunwei Tian
-- 提交：2026-12-07 · 分类 cs.CV · arXiv:2612.10918v1
-
-Strong multimodal generative models provide rich visual knowledge, but task adaptation requires turning that knowledge into effective task control. All-in-one image restoration makes this challenge concrete: diverse degradations must be removed while the underlying scene is preserved.
-
 ## 大语言模型
 
-### [AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](http://arxiv.org/abs/2612.13684v1)
+### [On the science of autonomous research and discovery I](http://arxiv.org/abs/2612.15488v1)
 
-- 作者：Jiaqi Li, Yutong Bian, Yanglin Zhang, Zihao Wang, Wancheng Niu 等 10 人
-- 提交：2026-12-08 · 分类 cs.CL · arXiv:2612.13684v1
+- 作者：Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada, Ethan Lake, Noam Levi 等 8 人
+- 提交：2026-12-09 · 分类 cs.AI · arXiv:2612.15488v1
 
-We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while lett…
+We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup.
 
-### [Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation](http://arxiv.org/abs/2612.13678v1)
+### [Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection](http://arxiv.org/abs/2612.15449v1)
 
-- 作者：Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra, Jakub Fiser
-- 提交：2026-12-08 · 分类 cs.CV · arXiv:2612.13678v1
+- 作者：Md Mizanur Rahaman Nayan, Azad J Naeemi
+- 提交：2026-12-09 · 分类 cs.LG · arXiv:2612.15449v1
 
-Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together.
+Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language model.
 
-### [Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue](http://arxiv.org/abs/2612.13673v1)
+### [When English Says Only "You": Script and Social Register in LLM Generation](http://arxiv.org/abs/2612.15419v1)
 
-- 作者：Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis
-- 提交：2026-12-08 · 分类 cs.LG · arXiv:2612.13673v1
+- 作者：Madhu Sudhan Rao Beesetty, Surbhi Sharma, Deepa Batlahalli Shivanna
+- 提交：2026-12-09 · 分类 cs.CL · arXiv:2612.15419v1
 
-AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them.
+Does requesting Latin-script romanization change the address register an LLM chooses when translating English "you"? We test eight models from five vendors on seven languages, with 242 message frames in three social contexts.
 
-### [Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?](http://arxiv.org/abs/2612.13667v1)
+### [A Spatially Structured Field-to-LLM Interface for Scientific Numerical Reasoning](http://arxiv.org/abs/2612.15417v1)
 
-- 作者：Mina Mikhael
-- 提交：2026-12-08 · 分类 cs.LG · arXiv:2612.13667v1
+- 作者：Yixuan Wang, Yujie Tang, Guannan He
+- 提交：2026-12-09 · 分类 cs.LG · arXiv:2612.15417v1
 
-Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output.
+Numerical simulations represent physical quantities as spatial fields, whose analysis often requires retrieving values and comparing different locations or regions.
 
-### [A standardized schema for automated meta-analysis of white-matter tracts literature](http://arxiv.org/abs/2612.13658v1)
+### [From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail](http://arxiv.org/abs/2612.15411v1)
 
-- 作者：Stephen Kiilu, Kimberly L. Ray, Austin J. Leigh, Franco Pestilli
-- 提交：2026-12-08 · 分类 q-bio.NC · arXiv:2612.13658v1
+- 作者：Sourish Dey
+- 提交：2026-12-09 · 分类 cs.LG · arXiv:2612.15411v1
 
-Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease.
+Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional.
 
-### [Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models](http://arxiv.org/abs/2612.13645v1)
+### [MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing](http://arxiv.org/abs/2612.15402v1)
 
-- 作者：Sweta Jena, Shruthi Muthukumar, Adithya Casichetty Addepalli, Likhit Bhogadi, Ronit Jalihal 等 7 人
-- 提交：2026-12-08 · 分类 cs.AI · arXiv:2612.13645v1
+- 作者：Ruoxi Liu, Philipp Koehn
+- 提交：2026-12-09 · 分类 cs.CL · arXiv:2612.15402v1
 
-Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods.
+Cross-lingual representation alignment aims to improve large language model (LLM) performance in low-resource languages by encoding semantically equivalent inputs similarly across languages.
 
-### [Safe Deployment-Time Learning from Untrusted Users](http://arxiv.org/abs/2612.13633v1)
+### [SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs](http://arxiv.org/abs/2612.15396v1)
 
-- 作者：Derda Kaymak, Bing Liu
-- 提交：2026-12-08 · 分类 cs.LG · arXiv:2612.13633v1
+- 作者：Luis Vasquez-Reina
+- 提交：2026-12-09 · 分类 cs.AI · arXiv:2612.15396v1
 
-An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's classifier, and asks a large language model (LLM) whether a new word is a synonym of a known one.
+Chain-of-thought (CoT) reasoning in large language models is overwhelmingly produced in English, regardless of the user's language, leaving non-English speakers unable to follow or audit the model's thinking.
 
-### [The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated](http://arxiv.org/abs/2612.13623v1)
+### [cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents](http://arxiv.org/abs/2612.15388v1)
 
-- 作者：David Hartmann, Anna Ricarda Luther, LK Seiling, Dimitri Staufer, Manuel Tonneau 等 6 人
-- 提交：2026-12-08 · 分类 cs.CL · arXiv:2612.13623v1
+- 作者：Shiwali Mohan, Nate Derbinsky
+- 提交：2026-12-09 · 分类 cs.AI · arXiv:2612.15388v1
 
-Researchers increasingly use automated toxicity scores from Perspective API, moderation endpoints, guard models, open classifiers, and LLM judges to evaluate language models and measure harmful speech.
+Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades as complexity grows, outputs vary from run to run, and decisions cannot be audited.
 
-### [SimNet++: From Real Captures to Physically Interactive Worlds](http://arxiv.org/abs/2612.13621v1)
+### [How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition](http://arxiv.org/abs/2612.15384v1)
 
-- 作者：Quan Meng, Snehal Jauhri, Angela Dai
-- 提交：2026-12-08 · 分类 cs.CV · arXiv:2612.13621v1
+- 作者：Yash Sukhdeve, Ajan Ahmed, Masudul H. Imtiaz
+- 提交：2026-12-09 · 分类 cs.LG · arXiv:2612.15384v1
 
-Real scenes capture how people use space through small objects, movable parts, and cluttered arrangements shaped by their interactions. Reconstructing these scenes requires recovering the detailed geometry as well as physical structure reflecting these complex arrangements in these real observations.
+Partial spoof detection is harder than full-utterance detection because only a small part of the signal is manipulated. At the same time, the rest stays bonafide, so a detector needs to decide both whether an utterance is manipulated and where it happens.
 
-### [Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2](http://arxiv.org/abs/2612.13614v1)
+### [FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs](http://arxiv.org/abs/2612.15379v1)
 
-- 作者：Umair Mehmood Imam
-- 提交：2026-12-08 · 分类 cs.CL · arXiv:2612.13614v1
+- 作者：Swastik Bhattacharya, Dipali Jain, Amisha Srivastava, Shamik Kundu, Sanjay Das 等 8 人
+- 提交：2026-12-09 · 分类 cs.LG · arXiv:2612.15379v1
 
-We present Bineric Heimdal, a model that masks personal data (PII) in text before it reaches any LLM, and puts the real values back in the answer, in 25 European languages.
+The rapid deployment of Large Language Models (LLMs) in safety-critical applications places stringent demands on memory efficiency, energy consumption, and reliability.
 
-### [TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification](http://arxiv.org/abs/2612.13610v1)
+### [Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups](http://arxiv.org/abs/2612.15369v1)
 
-- 作者：Etienne Le Naour, Tahar Nabil, Nicolas Vautier
-- 提交：2026-12-08 · 分类 cs.LG · arXiv:2612.13610v1
+- 作者：Di Zhu, Zihan Chen, Lei Nico Zheng
+- 提交：2026-12-09 · 分类 cs.CL · arXiv:2612.15369v1
 
-Time series foundation models have recently demonstrated strong zero-shot forecasting capabilities, but their potential extends beyond forecasting to other fundamental tasks, including imputing missing observations and extracting representations for downstream applications.
+Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation after generation, and its accuracy on tasks with distributed information rises without answer labels.
 
-### [Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models](http://arxiv.org/abs/2612.13589v1)
+### [DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation](http://arxiv.org/abs/2612.15364v1)
 
-- 作者：Sike Xiang, Yuqicheng Zhu, Bohang Sun, Amir Atapour-Abarghouei, Jialin Yu
-- 提交：2026-12-08 · 分类 cs.CL · arXiv:2612.13589v1
+- 作者：Renugadevi N, Vignesh Kumar Kembu, Antonino Nocera, Mitul Bhavesh Sheth, Vinod P
+- 提交：2026-12-09 · 分类 cs.CR · arXiv:2612.15364v1
 
-Diffusion large language models (dLLMs) generate answers through iterative denoising, where an incorrect answer along one trajectory does not necessarily preclude a correct answer along another.
+Large Language Models (LLMs) Retrieval-Augmented Generation (RAG) grounds LLMs in domain-specific knowledge bases, but introduces severe security vulnerabilities along the document supply chain.
 
 ## 具身智能
 
-### [VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms](http://arxiv.org/abs/2612.13613v1)
+### [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](http://arxiv.org/abs/2612.15352v1)
 
-- 作者：Chen Wu, Amirhossein Nourian, Yubai Wei, Hashem Haghbayan
-- 提交：2026-12-08 · 分类 cs.RO · arXiv:2612.13613v1
+- 作者：Jiaji Deng, Hao Chen, Yue Wu, Zhaoyang Liu, Bolin Ding
+- 提交：2026-12-09 · 分类 cs.RO · arXiv:2612.15352v1
 
-Vision-Language-Action (VLA) models provide a unified interface for translating visual observations and natural-language instructions into robot manipulation. However, deploying VLA models on resource-constrained embedded platforms introduces computational and timing constraints that can affect closed-loop task perform…
+Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting continual human interaction, persistent physical state, and cross-day self-improvement.
 
-### [VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models](http://arxiv.org/abs/2612.13611v1)
+### [Efficient Real-World RL Post-Training in OOD Environments](http://arxiv.org/abs/2612.15351v1)
 
-- 作者：Zijing Hu, Fengda Zhang, Kesen Zhao, Jiachun Pan, Mingze Zhou 等 7 人
-- 提交：2026-12-08 · 分类 cs.RO · arXiv:2612.13611v1
+- 作者：Fan Yang, Ziqian Wang, Jialan Wu, Dmitry Berenson
+- 提交：2026-12-09 · 分类 cs.RO · arXiv:2612.15351v1
 
-Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies.
+Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks.
 
-### [FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling](http://arxiv.org/abs/2612.13580v1)
+### [WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction](http://arxiv.org/abs/2612.15307v1)
 
-- 作者：Lin Yao
-- 提交：2026-12-08 · 分类 cs.RO · arXiv:2612.13580v1
+- 作者：Jianjie Fang, Xin Zhang, Peizhi Tang, Zhiheng Zheng, Zhaolu Wang 等 19 人
+- 提交：2026-12-09 · 分类 cs.AI · arXiv:2612.15307v1
 
-Robot-Use Agents (RUAs) enable coding Large Language Models (LLMs) to control robots without end-to-end Vision-Language-Action (VLA) or World-Action Model (WAM) training, yet face a horizon-latency dilemma: generating fresh control code at every short step is prohibitively slow, whereas packing many steps into one scri…
+Turning a real-world observation or user instruction into a persistent interactive world requires unifying spatial structure, physical causality, continuous editing, and real-time photorealistic synthesis around one evolving state.
 
-### [CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation](http://arxiv.org/abs/2612.13474v1)
+### [Steer-S1: Scaling World-Action Models via Steerability Pretraining](http://arxiv.org/abs/2612.15277v1)
 
-- 作者：Hangtian Hu, Zhekai Wang, Hongcheng Wang, Yan Shen, Shutian Zheng 等 11 人
-- 提交：2026-12-08 · 分类 cs.RO · arXiv:2612.13474v1
+- 作者：Hanyang Yu, Haitao Lin, Qijin She, Wun Lam Yeung, Yu Liu 等 11 人
+- 提交：2026-12-09 · 分类 cs.RO · arXiv:2612.15277v1
 
-Pretrained vision-language-action (VLA) policies often fail to recover once compounding errors push them into out-of-distribution states. DAgger addresses this distribution shift through expert interventions, but online human takeover is hard to scale.
+Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise.
 
-### [LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models](http://arxiv.org/abs/2612.13438v1)
+### [A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models](http://arxiv.org/abs/2612.15254v1)
 
-- 作者：Daojie Peng, Pei Liu, Nan Zheng, Zheng Li, Lang Zhang 等 8 人
-- 提交：2026-12-08 · 分类 cs.RO · arXiv:2612.13438v1
+- 作者：Bingxi Liu, Hao Chen, Xuanyi Li, Junning Qiu, An Li 等 14 人
+- 提交：2026-12-09 · 分类 cs.RO · arXiv:2612.15254v1
 
-Remote deployment allows robots to access large embodied foundation models, but inference latency can make cloud representations stale before they are used for action generation. We introduce LeapBot-CE, a training and deployment interface that decouples remote model computation from local action adaptation.
+Annotating untrimmed video for embodied learning demands both accurate temporal localization and faithful semantic description of fine-grained interactions. Although general-purpose multimodal large language models (MLLMs) can readily summarize video content, their ability to produce precise, event-level annotations di…
 
-### [PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding](http://arxiv.org/abs/2612.13404v1)
+### [GeoAuto: Output-Level Geometry Supervision for Driving VLAs](http://arxiv.org/abs/2612.15210v1)
 
-- 作者：Guoyang Xia, Kun Peng, Zeyu Liao, Chenbo Lü, Haofu Yu 等 19 人
-- 提交：2026-12-08 · 分类 cs.RO · arXiv:2612.13404v1
+- 作者：Feng Qiao, Wei Liu, Mingdian Liu, Chongruo Wu, Chenxi Lin 等 13 人
+- 提交：2026-12-09 · 分类 cs.CV · arXiv:2612.15210v1
 
-Reliable real-world benchmarking of vision-language-action (VLA) policies requires not only standardized task scenes, but also reproducible physical transitions and validated process assessment.
+Vision-Language-Action (VLA) models bring the world knowledge of vision-language models (VLMs) to end-to-end autonomous driving, but they are pre-trained on 2D image-text alignment and encode little metric 3D structure.
 
-### [WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos](http://arxiv.org/abs/2612.13359v1)
+### [DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding](http://arxiv.org/abs/2612.15199v1)
 
-- 作者：Hok Wai Tsui, Yinhuai Wang, Ping Tan
-- 提交：2026-12-08 · 分类 cs.RO · arXiv:2612.13359v1
+- 作者：Zheng Cao, Yuncong Yang, Jiaben Chen, Kushaan Naskar, Haoyu Zhen 等 6 人
+- 提交：2026-12-09 · 分类 cs.RO · arXiv:2612.15199v1
 
-Monocular human videos capture diverse whole-body dexterous manipulation behaviors, yet recovering finger articulation and hand-object geometry remains challenging due to occlusion and depth ambiguity, while embodiment differences further complicate interaction retargeting.
+Scaling action-conditioned world models across robots and environments requires interpreting what actions mean in each setup. The same numerical command can produce different visual consequences across embodiments, camera configurations, and control conventions, complicating both learning from heterogeneous robot data…
 
-### [Scale2Act: Exploring Efficient Embodied Pretraining Recipe with Egocentric and Robot Experience](http://arxiv.org/abs/2612.13357v1)
+### [SpecRUA: Speculative Robot-Use Agents](http://arxiv.org/abs/2612.14929v1)
 
-- 作者：Tinghao Wang, Yang Ding, Xiaobao Wei
-- 提交：2026-12-08 · 分类 cs.RO · arXiv:2612.13357v1
+- 作者：Yu-Yang Qian, Xinghao Xie, Yuanbo Yang, Lanxiang Hu, Shaoxiong Duan 等 7 人
+- 提交：2026-12-09 · 分类 cs.RO · arXiv:2612.14929v1
 
-Egocentric human data offers a scalable source of manipulation experience for robot learning, yet how to integrate human experience with robot demonstrations for scalable embodied pretraining remains insufficiently explored.
+Robot-use agents (RUAs) have emerged as a promising paradigm for robotic manipulation, where a large language model (LLM) operates a robot through a multi-turn loop of reasoning, tool calls, and actions.
 
-### [Knowing Where It Matters: Branching Off Demonstrations for On-Policy and Corrective Preferences in VLA Post-Training](http://arxiv.org/abs/2612.13296v1)
+### [PRESAGE: Predictive RErouting for Safe Action GEneration](http://arxiv.org/abs/2612.14886v1)
 
-- 作者：Sibo Tian, Chang Liu, Minghui Zheng, Xiao Liang
-- 提交：2026-12-08 · 分类 cs.RO · arXiv:2612.13296v1
+- 作者：Gabriel Peixoto de Carvalho, Fernanda Miyuki Yamada, Hiroki Takahashi, Tetsuya Sawanobori, Takato Horii
+- 提交：2026-12-09 · 分类 cs.RO · arXiv:2612.14886v1
 
-Vision-Language-Action (VLA) policies trained by imitation learning often exhibit brittle behavior at deployment. Failures during task execution can originate from subtle deviations in seemingly reasonable earlier actions, driving the policy beyond the coverage of its training demonstrations and into unfamiliar states.…
+From diffusion planners to vision-language-action models, generative motion policies learn complex manipulation from demonstrations. However, they have no mechanism to avoid collisions with a previously unseen or moving obstacle.
 
-### [WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis](http://arxiv.org/abs/2612.13258v1)
+### [FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models](http://arxiv.org/abs/2612.14847v1)
 
-- 作者：Junshu Pan, Zhixiang Zhou, Xingyu Hu, Wenhan Wang, Kejia Bian 等 19 人
-- 提交：2026-12-08 · 分类 cs.CV · arXiv:2612.13258v1
+- 作者：Andrey Moskalenko, Nazarii Karpov, Roman Tarasov, Nikita Kachaev, Albina Burlova 等 11 人
+- 提交：2026-12-09 · 分类 cs.RO · arXiv:2612.14847v1
 
-World modeling is increasingly pursued across diverse model paradigms, including general world models, world action models, vision-language-action policies, video generation models, and foundation models.
+Vision-Language-Action (VLA) models are commonly built on pretrained vision-language models (VLMs). However, the impact of robotics-specific adaptation on demographic fairness remains poorly understood.
 
-### [Learning to Act from Unified Visual Experience](http://arxiv.org/abs/2612.13253v1)
+### [FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation](http://arxiv.org/abs/2612.14717v1)
 
-- 作者：Bo Yue, Wenlve Zhou, Hengyan Liu, Ruixiang Wang, Yongyi Su 等 11 人
-- 提交：2026-12-08 · 分类 cs.RO · arXiv:2612.13253v1
+- 作者：Zizhe Wang, Yi Huang, Jia Deng, Jianing Li
+- 提交：2026-12-09 · 分类 cs.RO · arXiv:2612.14717v1
 
-While natural language provides a compact interface for task specification, it depends on aligned text annotations and leaves scene-specific geometry and interaction dynamics implicit.
+Vision-Language-Action (VLA) models built on 10-30 Hz RGB cameras suffer severe motion blur, sensing-and-inference lag, and low-light signal-to-noise ratio (SNR) collapse during dynamic robotic manipulation.
 
-### [PhysGuide: Steering Robotic Actions through Active Physical Perception](http://arxiv.org/abs/2612.13239v1)
+### [Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners](http://arxiv.org/abs/2612.14682v1)
 
-- 作者：Xiyu Zhu, Yunfan Lou, Boxian Yao, Weile Li, Zinuo Jin 等 7 人
-- 提交：2026-12-08 · 分类 cs.RO · arXiv:2612.13239v1
+- 作者：Zirui Li, Zhiqi Mao, Kuiyu Chen, Zhi Hou, Yangang Ren 等 9 人
+- 提交：2026-12-09 · 分类 cs.RO · arXiv:2612.14682v1
 
-Vision-language-action (VLA) models and world-action models (WAMs) enable versatile manipulation, yet tasks sensitive to physical properties require quantitative information that visual and tactile observations do not directly specify.
+Vision-language-action (VLA) policies must keep learning after deployment, yet continual fine-tuning erases skills in ways that training signals do not reveal: the loss falls while the robot reaches for the wrong object.
 
 ---
 
