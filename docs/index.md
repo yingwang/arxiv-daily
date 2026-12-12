@@ -1,4 +1,4 @@
-# arXiv 每日摘要 · 2026-12-11
+# arXiv 每日摘要 · 2026-12-12
 
 > 自动抓取，方向：图像复原 / 低层视觉、大语言模型、具身智能。数据来自 arXiv API，仅收录最近两天提交的论文，标题与摘要保留英文原文。
 
@@ -31,55 +31,6 @@ Real-world raw image denoising is challenging due to camera-dependent and spatia
 - 提交：2026-12-10 · 分类 cs.CV · arXiv:2612.15991v1
 
 Modern smartphone cameras achieve wide zoom ranges by combining optical and digital zoom. In digital zoom, the region of interest (ROI) is cropped from the sensor-captured frame and processed through an image signal processing (ISP) pipeline to upsample it to the desired resolution.
-
-### [Learning Solver-State Score Corrections for Hyperspectral Image Restoration](http://arxiv.org/abs/2612.14936v1)
-
-- 作者：Yukun Cui, Jiangshe Zhang, Shuang Xu, Lilun Deng, Haowen Bai 等 9 人
-- 提交：2026-12-09 · 分类 cs.CV · arXiv:2612.14936v1
-
-Hyperspectral image restoration aims to suppress noise or enhance spatial resolution while preserving spectral information. Model-based methods formulate restoration as an optimization problem that combines data fidelity with priors such as low rank and local smoothness.
-
-### [PCD: Reference-Free Detection of Impactful Hallucinations in Super-Resolved MRI](http://arxiv.org/abs/2612.14903v1)
-
-- 作者：Jaivardhan Biyani, Vadivu G
-- 提交：2026-12-09 · 分类 cs.CV · arXiv:2612.14903v1
-
-Super-resolution (SR) turns a fast, low-resolution MRI scan into a sharper image that can be used for diagnosis. However, an SR model has to predict fine detail that the scanner did not measure.
-
-### [Rethinking Mapping Conflicts in Joint Low-Light Image Enhancement and Deblurring](http://arxiv.org/abs/2612.14707v1)
-
-- 作者：Ruxue Li, Hansen Feng, Lizhi Wang
-- 提交：2026-12-09 · 分类 cs.CV · arXiv:2612.14707v1
-
-Joint low-light image enhancement and deblurring remains challenging in dynamic scenes due to an inherent exposure trade-off: longer exposures improve the signal-to-noise ratio but introduce motion blur, whereas shorter exposures reduce blur but leave significant noise.
-
-### [RADNet: Retinex-based adaptive spatial diffusion network for thermal-guided low-light UAV image enhancement](http://arxiv.org/abs/2612.14633v1)
-
-- 作者：Yu Wang, Zhicheng Zhao, Jiangong Xu, Dong Geng, Changyu Shi 等 8 人
-- 提交：2026-12-09 · 分类 cs.CV · arXiv:2612.14633v1
-
-Low-Light UAV imagery often suffers from severe underexposure and spatially nonuniform illumination, which obscure visible structures and degrade downstream perception. Thermal imagery can provide complementary structural cues under such conditions.
-
-### [Learnability Enhancement for Low-Light Raw Image Denoising: A Data Perspective](http://arxiv.org/abs/2612.14619v1)
-
-- 作者：Hansen Feng, Lizhi Wang, Yuzhi Wang, Haoqiang Fan, Hua Huang
-- 提交：2026-12-09 · 分类 eess.IV · arXiv:2612.14619v1
-
-Low-light raw image denoising is an essential task in computational photography, to which the learning-based method has become the mainstream solution. The standard paradigm of the learning-based method is to learn the mapping between the paired real data, i.e., the low-light noisy image and its clean counterpart.
-
-### [StreamST: Real-Time Streaming Space-Time Video Super-Resolution with Diffusion Models](http://arxiv.org/abs/2612.14373v1)
-
-- 作者：Peilin Sun, Guo-Hua Wang, Xiaohao Chen, Qing-Guo Chen, Zhao Xu 等 6 人
-- 提交：2026-12-09 · 分类 cs.CV · arXiv:2612.14373v1
-
-Space-time video super-resolution (STVSR) aims to increase both the spatial resolution and frame rate of videos. Existing diffusion-based methods achieve strong restoration quality, but their high inference cost limits real-time processing of continuous video streams.
-
-### [DiGAConv: Diffusion-driven Guidance-modulated Adaptive Convolution for Pansharpening](http://arxiv.org/abs/2612.14232v1)
-
-- 作者：Chenghao Yue, Ran Ran, Yu Zhong, Zihan Cao, Hong-Xia Dou 等 6 人
-- 提交：2026-12-09 · 分类 cs.CV · arXiv:2612.14232v1
-
-Standard convolutional kernels in pansharpening often face challenges due to spatial invariance, resulting in limited adaptability and efficiency in feature extraction.
 
 ## 大语言模型
 
@@ -255,4 +206,4 @@ Embodied recursive self-improvement (RSI) endows robots with the capacity to pro
 
 ---
 
-本期共收录 35 篇。
+本期共收录 28 篇。
