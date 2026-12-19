@@ -1,4 +1,4 @@
-# arXiv 每日摘要 · 2026-12-18
+# arXiv 每日摘要 · 2026-12-19
 
 > 自动抓取，方向：图像复原 / 低层视觉、大语言模型、具身智能。数据来自 arXiv API，仅收录最近两天提交的论文，标题与摘要保留英文原文。
 
@@ -38,48 +38,6 @@ Unpaired image denoising alleviates the practical challenge of acquiring accurat
 - 提交：2026-12-17 · 分类 cs.LG · arXiv:2612.27768v1
 
 Simulating accurate, high-resolution flood maps with hydrodynamic models on fine grids is computationally expensive and time-consuming for large catchments. A cheaper and faster alternative is to simulate the flood on a coarse grid and then apply flood map downscaling, which refines the resulting flood maps onto a fine…
-
-### [AquaMamba: Physics-Guided Residual Learning for Underwater Image Enhancement](http://arxiv.org/abs/2612.26991v1)
-
-- 作者：Shivarth Rai, Tejeswar Pokuri
-- 提交：2026-12-16 · 分类 cs.CV · arXiv:2612.26991v1
-
-Underwater imagery suffers from severe degradation, including color distortion, low contrast, and blurred details. While recent State Space Models (SSMs) offer linear complexity and global receptive fields for image enhancement, they struggle in aquatic environments due to a lack of physical grounding and the spatial c…
-
-### [Adaptive Knot Quantization with Usage-Weighted Error for Efficient Look-Up Table Compression in Image Super-Resolution](http://arxiv.org/abs/2612.26217v1)
-
-- 作者：Yuheng Xu, Jie Liu, Tong Lu
-- 提交：2026-12-16 · 分类 cs.CV · arXiv:2612.26217v1
-
-Look-Up Table (LUT) based methods have emerged as a promising paradigm for efficient image super-resolution by replacing expensive convolution operations with fast memory lookups. However, the storage requirements of LUT-based models remain a critical bottleneck for deployment on resource-constrained edge devices.
-
-### [A Benchmark and Physics-Aware Framework for Joint UAV Low-Light Enhancement and Deblurring with Flight-State Priors](http://arxiv.org/abs/2612.26193v1)
-
-- 作者：Ronghua Xu, Jin Xie, Jing Nie, Jiale Cao, Yanwei Pang
-- 提交：2026-12-16 · 分类 cs.CV · arXiv:2612.26193v1
-
-Low-light UAV imaging couples insufficient illumination with motion blur, as longer exposures amplify motion blur and produce spatially varying blur governed by viewing geometry and flight states.
-
-### [CMDiff: Cross Modality Guidance for Guided Thermal Super-Resolution with Diffusion Models](http://arxiv.org/abs/2612.25995v1)
-
-- 作者：Jiangcong Xu, Hui Li, Chunyang Cheng, Zhongwei Shen, Xiaoqing Luo 等 8 人
-- 提交：2026-12-16 · 分类 cs.CV · arXiv:2612.25995v1
-
-Guided Thermal Super-Resolution (GTSR) is a critical task for recovering high-fidelity thermal details by leveraging auxiliary high-resolution visible guidance. However, existing methods often struggle with the modality gap, leading to suboptimal texture transfer or thermal feature distortion.
-
-### [Hyperspectral Image Restoration with Co-Regularization of Frequency-Specialized Diffusion and Adaptive Graph Group Sparsity](http://arxiv.org/abs/2612.25868v1)
-
-- 作者：Yifan Cai, Ting Hu, Zhe Li, Jinchao Feng, Xiaobin Zhao 等 7 人
-- 提交：2026-12-16 · 分类 cs.CV · arXiv:2612.25868v1
-
-Combination of handcrafted prior and diffusion model have shown promising prospects for restoring hyperspectral images (HSIs) corrupted by mixed noises, such as Gaussian, stripe, and impulse noise. However, image loss and noise residue remain a challenge.
-
-### [Demand-Aware Mixed Resolution Diffusion for Scene Text Image Restoration](http://arxiv.org/abs/2612.25817v1)
-
-- 作者：Hanxing Chi, Zhenyao Wu, Xinyi Wu, Yu Wang, Song Wang 等 6 人
-- 提交：2026-12-16 · 分类 cs.CV · arXiv:2612.25817v1
-
-Scene Text Image Restoration (STIR) requires faithful background recovery and accurate reconstruction of fine-grained character structures. Text and background exhibit substantially different restoration demands, yet existing diffusion models allocate latent tokens uniformly across the image, limiting representation ca…
 
 ## 大语言模型
 
@@ -255,4 +213,4 @@ How can robots learn to manipulate complex deformable objects through scalable p
 
 ---
 
-本期共收录 35 篇。
+本期共收录 29 篇。
