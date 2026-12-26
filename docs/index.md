@@ -1,4 +1,4 @@
-# arXiv 每日摘要 · 2026-12-25
+# arXiv 每日摘要 · 2026-12-26
 
 > 自动抓取，方向：图像复原 / 低层视觉、大语言模型、具身智能。数据来自 arXiv API，仅收录最近两天提交的论文，标题与摘要保留英文原文。
 
@@ -38,34 +38,6 @@ Absorption and scattering in underwater environments severely degrade image qual
 - 提交：2026-12-24 · 分类 cs.CV · arXiv:2612.40488v1
 
 Streaming Video Super-Resolution (VSR) relies on causal Key-Value (KV) memory for constant-memory, low-latency inference, but suffers critically from causal cache contamination, where corrupted frames pollute the historical context, causing irreversible error accumulation and hallucination drift.
-
-### [Variational Imaging with Total Deep Variation: A Foundational Regularizer for Inverse Problems](http://arxiv.org/abs/2612.39524v1)
-
-- 作者：Johannes Hertrich, Erich Kobler, Lisa Krimbacher, Sebastian Neumayer
-- 提交：2026-12-23 · 分类 cs.CV · arXiv:2612.39524v1
-
-Recent reconstruction foundation models such as RAM solve many inverse problems with one feed-forward network, but their objective is implicit and tied to the training operators. Explicit learned regularizers work with any forward model but have lagged behind in performance.
-
-### [Plug-in Posteriors: From Point Estimates to Structured and Interpretable Uncertainty](http://arxiv.org/abs/2612.39430v1)
-
-- 作者：Teo Deveney, Ivor Simpson, Neill Campbell
-- 提交：2026-12-23 · 分类 cs.CV · arXiv:2612.39430v1
-
-Reconstructions from imaging inverse-problem solvers typically come with little or no usable notion of uncertainty. In this work we propose plug-in posteriors, a lightweight postprocessing method that can be added to any baseline reconstruction method to provide accurately structured and interpretable uncertainty quant…
-
-### [DCSTD: Degradation-Conditioned Scale-Transition Distillation for Remote Sensing Image Dehazing](http://arxiv.org/abs/2612.38717v1)
-
-- 作者：Zitong Wang, Jiahui Li, Xiulai Li, Chengchao Wang
-- 提交：2026-12-23 · 分类 cs.CV · arXiv:2612.38717v1
-
-Remote sensing images acquired under hazy atmospheric conditions often exhibit reduced contrast, color distortion, and weakened spatial details. Compact dehazing networks are attractive for deployment, but their reduced capacity can limit the preservation of structural information.
-
-### [4DCVS: Feed-Forward 4D Reconstruction of High-Speed Scenes via Complementary Vision Sensors](http://arxiv.org/abs/2612.38305v1)
-
-- 作者：Xuezhen Wang, Yapeng Meng, Li Ma, Yuguo Chen, Xiangru Chen 等 9 人
-- 提交：2026-12-23 · 分类 cs.CV · arXiv:2612.38305v1
-
-High-speed 4D reconstruction demands high temporal resolution, yet standard cameras suffer from exposure motion blur and large inter-frame displacements, requiring both deblurring and temporal interpolation. While high-speed cameras alleviate these issues, their bandwidth and power consumption limit practical use.
 
 ## 大语言模型
 
@@ -241,4 +213,4 @@ World models are rapidly emerging as a foundation for embodied intelligence, ena
 
 ---
 
-本期共收录 33 篇。
+本期共收录 29 篇。
