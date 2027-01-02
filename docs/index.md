@@ -1,4 +1,4 @@
-# arXiv 每日摘要 · 2027-01-01
+# arXiv 每日摘要 · 2027-01-02
 
 > 自动抓取，方向：图像复原 / 低层视觉、大语言模型、具身智能。数据来自 arXiv API，仅收录最近两天提交的论文，标题与摘要保留英文原文。
 
@@ -24,20 +24,6 @@ Recent advancements in Large Multimodal Models (LMMs)-based Image Quality Assess
 - 提交：2026-12-31 · 分类 cs.CV · arXiv:2612.49794v1
 
 Diffusion-based video super-resolution (VSR) produces perceptually convincing results, yet users have little control over how this ill-posed problem is resolved. Our preliminary work, SparkVSR, allows users to restore or edit a few keyframes with any image model and propagates their content through the video using a ke…
-
-### [RestoreJev: Learning Agentic Image Restoration with System One Decisions](http://arxiv.org/abs/2612.49100v1)
-
-- 作者：Song Fei, Tian Ye, Sicheng Yang, Wenxue Li, Lei Zhu
-- 提交：2026-12-30 · 分类 cs.CV · arXiv:2612.49100v1
-
-Real-world photographs often exhibit interacting degradations, making restoration quality sensitive to the order of operations. For many restoration agents, planning with language or vision-language models and testing candidate tools introduce substantial inference latency.
-
-### [BeamLearner: Learnable apodization and super-resolution for delay-and-sum beamforming](http://arxiv.org/abs/2612.48023v1)
-
-- 作者：Christopher Hahne
-- 提交：2026-12-30 · 分类 cs.CV · arXiv:2612.48023v1
-
-This study examines when learned receive apodization improves microbubble localization and B-mode image reconstruction. BeamLearner is a differentiable delay-and-sum beamformer that uses delayed channel signals to predict how much each receive element contributes to each pixel.
 
 ## 大语言模型
 
@@ -213,4 +199,4 @@ Improving the end-to-end task performance of robot-use agents requires scalable 
 
 ---
 
-本期共收录 29 篇。
+本期共收录 27 篇。
